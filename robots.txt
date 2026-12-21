@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maramnjahi.me/sitemap.xml
