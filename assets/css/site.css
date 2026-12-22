@@ -309,3 +309,11 @@ body.menu-open{overflow:hidden}
 .bar{z-index:50}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .reduce .menu-links a{opacity:1;translate:none}
+
+/* phones: same hero entrance, shorter, so the name and photo show sooner */
+@media (max-width:980px){
+  .anim .hero-name .ch{transition-duration:.7s;transition-delay:calc(var(--i)*25ms)}
+  .anim .hero-role,.anim .hero-sub,.anim .hero-actions{transition-duration:.5s;transition-delay:.1s}
+  .anim .arch{transition-duration:.7s;transition-delay:0s}
+  .anim .arch img{scale:1.08;transition-duration:.9s;transition-delay:0s}
+}

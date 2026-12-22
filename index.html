@@ -49,7 +49,7 @@
       </div>
       <figure class="hero-portrait">
         <div class="ring"></div><div class="disc"></div><div class="disc2"></div>
-        <div class="arch"><img src="/assets/img/hero-night.webp" alt="Maram Njahi"></div>
+        <div class="arch"><img fetchpriority="high" src="/assets/img/hero-night.webp" alt="Maram Njahi"></div>
         <div class="cursor"><svg aria-hidden="true" width="20" height="22" viewBox="0 0 20 22"><path d="M2 2l15 8-7 2-3 7z" fill="#C2416E" stroke="#fff" stroke-width="1.5"/></svg><span>Maram</span></div>
         <span class="spark" style="right:30px;bottom:90px">✦</span><span class="spark" style="left:40px;bottom:40px;font-size:18px">✦</span>
       </figure>
@@ -64,7 +64,7 @@
 
 <section class="about" id="about">
   <div class="wrap">
-    <figure class="about-photo reveal"><img src="/assets/img/about-esprit.webp" alt="Maram Njahi at ESPRIT on graduation day"></figure>
+    <figure class="about-photo reveal"><img loading="lazy" decoding="async" src="/assets/img/about-esprit.webp" alt="Maram Njahi at ESPRIT on graduation day"></figure>
     <div class="reveal">
       <h2 class="h2">About me</h2>
       <p class="about-hello">Hello!</p>
@@ -84,9 +84,9 @@
   <div class="wrap">
     <div class="work-head"><h2 class="h2">Selected <em>work</em></h2><p class="work-intro">Five projects: my final-year platform, two open-source services I published on GitHub, and two team projects. Each one shows what I built and how.</p></div>
     <ol class="index">
-      <li><a href="#coachmind" style="--c:var(--pink)"><span class="index-thumb"><img src="/assets/media/coachmind-poster.jpg" alt=""></span><span class="index-name">CoachMind AI</span><span class="index-what">AI-assisted coaching platform with movement analysis</span><span class="index-when">Final-year project, 2026</span></a></li>
-      <li><a href="#smart-farming" style="--c:var(--butter)"><span class="index-thumb"><img src="https://i.ytimg.com/vi/CDUfhInOntg/mqdefault.jpg" alt=""></span><span class="index-name">Smart Farming</span><span class="index-what">IoT platform for smart irrigation and crop monitoring</span><span class="index-when">Team project, 2025</span></a></li>
-      <li><a href="#chic-circle" style="--c:var(--mint)"><span class="index-thumb"><img src="/assets/media/chic-circle.jpg" alt=""></span><span class="index-name">Chic Circle</span><span class="index-what">AI wardrobe and fashion marketplace, native mobile</span><span class="index-when">Team project</span></a></li>
+      <li><a href="#coachmind" style="--c:var(--pink)"><span class="index-thumb"><img loading="lazy" decoding="async" src="/assets/media/coachmind-thumb.webp" alt=""></span><span class="index-name">CoachMind AI</span><span class="index-what">AI-assisted coaching platform with movement analysis</span><span class="index-when">Final-year project, 2026</span></a></li>
+      <li><a href="#smart-farming" style="--c:var(--butter)"><span class="index-thumb"><img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/CDUfhInOntg/mqdefault.jpg" alt=""></span><span class="index-name">Smart Farming</span><span class="index-what">IoT platform for smart irrigation and crop monitoring</span><span class="index-when">Team project, 2025</span></a></li>
+      <li><a href="#chic-circle" style="--c:var(--mint)"><span class="index-thumb"><img loading="lazy" decoding="async" src="/assets/media/chic-circle.jpg" alt=""></span><span class="index-name">Chic Circle</span><span class="index-what">AI wardrobe and fashion marketplace, native mobile</span><span class="index-when">Team project</span></a></li>
       <li><a href="#webhook-inbox" style="--c:var(--lilac)"><span class="index-thumb index-thumb--term"><i class="ok">202 accepted</i><i class="mid">200 duplicate</i><i class="bad">401 rejected</i></span><span class="index-name">webhook-inbox</span><span class="index-what">Reliable webhook ingestion service</span><span class="index-when">Open source, 2026</span></a></li>
       <li><a href="#safe-sql-mcp" style="--c:var(--peach)"><span class="index-thumb index-thumb--term"><i>SELECT * …</i><i class="mid">"***" masked</i><i class="bad">read-only</i></span><span class="index-name">safe-sql-mcp</span><span class="index-what">Read-only database access for AI agents</span><span class="index-when">Open source, 2026</span></a></li>
     </ol>
@@ -96,7 +96,7 @@
       <h3 class="case-title">CoachMind AI</h3>
       <p class="case-lead">An AI-assisted coaching platform with movement analysis and a RAG assistant.</p>
       <figure class="film">
-        <div class="film-frame"><video class="film-video" src="/assets/media/coachmind.mp4" poster="/assets/media/coachmind-poster.jpg" muted loop playsinline autoplay></video><button type="button" class="film-sound" aria-pressed="false"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="film-sound-label">Sound on</span></button></div>
+        <div class="film-frame"><video class="film-video" src="/assets/media/coachmind.mp4" data-poster="/assets/media/coachmind-poster.webp" preload="none" muted loop playsinline></video><button type="button" class="film-sound" aria-pressed="false"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="film-sound-label">Sound on</span></button></div>
         <figcaption>Mobile app walkthrough. Source code is private.</figcaption>
       </figure>
       <div class="case-grid">
@@ -110,7 +110,7 @@
       </div>
       <section class="loop">
         <div><h4 class="loop-title">Automated coach follow-up</h4><p>An n8n workflow automates the follow-up of each corrective exercise, from the athlete's retest to the coach's review.</p><ul class="tags"><li>n8n</li><li>NestJS webhooks</li><li>Switch rules</li><li>Wait and resume</li></ul></div>
-        <figure><div class="flow-frame"><img src="/assets/img/n8n-loop.webp" alt="The real n8n workflow"><svg aria-hidden="true" class="flow-run" viewBox="0 0 1402 490" aria-hidden="true"><path id="flowPath" d="M52 333 C100 333 110 350 149 350 C200 350 220 267 262 267 C320 267 330 186 374 186 C430 186 450 156 508 156 C620 156 700 178 768 178 C800 178 820 155 851 155 C880 155 900 394 941 394 C1100 394 1200 409 1328 409 L1372 409 L1372 468 L725 468 L725 178 L768 178"/><circle r="12" class="flow-dot"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#flowPath"/></animateMotion></circle></svg></div><figcaption>The n8n workflow.</figcaption></figure>
+        <figure><div class="flow-frame"><img loading="lazy" decoding="async" src="/assets/img/n8n-loop.webp" alt="The real n8n workflow"><svg aria-hidden="true" class="flow-run" viewBox="0 0 1402 490" aria-hidden="true"><path id="flowPath" d="M52 333 C100 333 110 350 149 350 C200 350 220 267 262 267 C320 267 330 186 374 186 C430 186 450 156 508 156 C620 156 700 178 768 178 C800 178 820 155 851 155 C880 155 900 394 941 394 C1100 394 1200 409 1328 409 L1372 409 L1372 468 L725 468 L725 178 L768 178"/><circle r="12" class="flow-dot"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#flowPath"/></animateMotion></circle></svg></div><figcaption>The n8n workflow.</figcaption></figure>
       </section>
     </article>
 
@@ -127,7 +127,7 @@
           <ul class="tags"><li>Flutter</li><li>React</li><li>NestJS</li><li>Microservices</li></ul>
           <a class="btn btn-dark" href="https://github.com/AmineOuerghi07/DreamCraftPim">View on GitHub</a>
         </div>
-        <figure><div class="media-frame yt" data-yt="CDUfhInOntg"><img src="https://i.ytimg.com/vi/CDUfhInOntg/hqdefault.jpg" alt="Smart Farming project video"><button type="button" class="yt-play" aria-label="Play the Smart Farming video"><svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></button></div><figcaption>Team video, ESPRIT Bal des Projets 2025.</figcaption></figure>
+        <figure><div class="media-frame yt" data-yt="CDUfhInOntg"><img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/CDUfhInOntg/hqdefault.jpg" alt="Smart Farming project video"><button type="button" class="yt-play" aria-label="Play the Smart Farming video"><svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></button></div><figcaption>Team video, ESPRIT Bal des Projets 2025.</figcaption></figure>
       </div>
     </article>
 
@@ -144,7 +144,7 @@
           <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>NestJS</li></ul>
           <a class="btn btn-dark" href="https://github.com/maramnjahi/chic-circle">View on GitHub</a>
         </div>
-        <figure><div class="media-frame"><video class="clip" src="/assets/media/chic-circle.mp4" poster="/assets/media/chic-circle.jpg" muted loop playsinline autoplay></video></div></figure>
+        <figure><div class="media-frame"><video class="clip" src="/assets/media/chic-circle.mp4" data-poster="/assets/media/chic-circle.jpg" preload="none" muted loop playsinline></video></div></figure>
       </div>
     </article>
 

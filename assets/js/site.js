@@ -8,7 +8,7 @@
   const h1=$('.hero-name'); let n=0;
   h1.innerHTML=h1.textContent.split(' ').map(w=>'<span class="w">'+[...w].map(c=>'<span class="ch" style="--i:'+(n++)+'">'+c+'</span>').join('')+'</span>').join(' ');
   const go=()=>requestAnimationFrame(()=>document.body.classList.add('loaded'));
-  (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(go); setTimeout(go,1500);
+  (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(go); setTimeout(go,matchMedia('(max-width:980px)').matches?300:1500);
 
   /* typer */
   const t=$('.typer'); const words=JSON.parse(t.dataset.words); let w=0,i=words[0].length,del=true;
@@ -90,6 +90,10 @@
   const links=$$('.bar-links a'); const secs=links.map(a=>$(a.getAttribute('href'))).filter(Boolean);
   const nav=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-45% 0px -50% 0px'});
   secs.forEach(s=>nav.observe(s));
+
+  /* videos: fetch the poster just before they come into view; the file itself loads on play */
+  const posters=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.poster=e.target.dataset.poster;posters.unobserve(e.target)}}),{rootMargin:'800px 0px'});
+  $$('video[data-poster]').forEach(v=>posters.observe(v));
 
   /* CoachMind film: sound toggle, pause out of view */
   const film=$('.film-video');
